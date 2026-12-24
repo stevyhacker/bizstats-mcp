@@ -48,18 +48,18 @@ bunx @modelcontextprotocol/inspector --transport http --server-url https://api.b
 
 | Tool | What it returns |
 | --- | --- |
-| `search_companies` | Search 50,000+ Montenegrin entities by name, PIB tax ID, municipality, or NACE activity code |
-| `get_company` | Multi-year financial statements (revenue, net profit, assets, headcount), CRPS officers and owners, tax-debt and blocked-account flags, and linked tenders |
-| `rank_companies` | Rank companies by revenue, net profit, profit margin, assets, or employees with year, sector, and municipality filters |
-| `search_tenders` | Search Montenegro public procurement notices (CeJN) by keyword, buyer, supplier PIB, CPV code, status, or value |
+| `search_companies` | Search 50,000+ Montenegrin entities by name, PIB tax ID, activity, or owner, optionally within a sector or municipality |
+| `get_company` | Multi-year financial statements (revenue, net profit, assets, headcount), CRPS officers and owners, tax-debt and blocked-account flags, linked tenders, and a link to the optional paid PDF reports |
+| `rank_companies` | Rank and count companies by revenue, net profit, profit margin, revenue change, pay, or employees with year, sector, and municipality filters |
+| `search_tenders` | Search Montenegro public procurement notices (CeJN) by keyword (anywhere or title only), buyer, municipality, CPV code, status, date, or value |
 | `get_tender` | Full details, lots, awards, and linked entities for a single public tender |
-| `search_public_payments` | Search state treasury disbursements by recipient, PIB, ministry, or date window |
+| `search_public_payments` | Search state treasury disbursements by recipient, account, expense item, or document number, sorted by date or amount |
 | `find_person` | Find founders, directors, and beneficial owners across Montenegrin companies |
 | `get_person` | Full list of active and historical company roles for a person slug |
 | `get_recent_changes` | Recent registry updates, newly filed statements, and account-blockade events |
 | `get_dataset_status` | Coverage counts and last-updated timestamps across all ingested public datasets |
 
-Every tool response includes source URLs, access date, and CC BY 4.0 attribution metadata so agents can cite each figure.
+Every tool response includes source URLs, access date, and a link to the [BizStats.me Data License](https://bizstats.me/data-license/) so agents can cite each figure.
 
 ## Rate limits and data caveats
 
